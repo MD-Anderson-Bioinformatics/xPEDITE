@@ -16,7 +16,7 @@
 ## nginx proxy image
 ##
 
-FROM nginx:alpine3.18-slim
+FROM nginx:alpine3.24-slim@sha256:c293b28729906d97fa5302fce3bd79bd27a3ea9a5d9604e21c6ff0ebf14549fc
 
 ARG NGINX_UID=1001
 ARG NGINX_GID=1001

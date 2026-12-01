@@ -184,9 +184,10 @@ RUN cd /app && npm install --omit=dev && \
     groupadd -g ${NODE_GID} ${NODE_GRP} && \
     usermod -g ${NODE_GRP} ${NODE_USER} && \
     mkdir -p /data/ && \
+    mkdir -p /logs/ && \
     mkdir -p /reports/ && \
     mkdir -p ${PATHWAY_LOADER} && \
-    chown -R ${NODE_USER}:${NODE_GRP} /home/${NODE_USER} ${PATHWAY_LOADER} /data /reports /app /workspace && \
+    chown -R ${NODE_USER}:${NODE_GRP} /home/${NODE_USER} ${PATHWAY_LOADER} /data /logs /reports /app /workspace && \
     R CMD javareconf
 
 EXPOSE 3000

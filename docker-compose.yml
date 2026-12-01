@@ -71,8 +71,8 @@ services:
       LDAP_JWT_HOST: ${LDAP_JWT_HOST}
       # For LDAP-JWT authentication. Optional active directory group allowed access to xPEDITE
       AUTHORIZED_GROUP: ${AUTHORIZED_GROUP}
-      # Log file path inside the container:
-      LOG_FILE_PATH: /home/nodeuser/xpedite_backend.log
+      # Log file path inside the container. Path set to match mounted xpedite-logs volume:
+      LOG_FILE_PATH: /logs/xpedite_backend.log
       LOG_LEVEL: ${LOG_LEVEL:-info}
       # Set to '0' to allow self-signed certificate from proxy container
       NODE_TLS_REJECT_UNAUTHORIZED: '0'
